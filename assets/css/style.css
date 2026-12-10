@@ -1519,3 +1519,26 @@ summary {
     transform: none;
   }
 }
+
+/* ---------- scroll reveal: mesmos valores da entrada do herói ---------- */
+.js [data-reveal] {
+  opacity: 0;
+  transform: translateY(18px);
+  transition: opacity 0.9s ease, transform 1.1s var(--ease);
+}
+
+.js [data-reveal].from-up {
+  transform: translateY(-18px);
+}
+
+.js [data-reveal].in {
+  opacity: 1;
+  transform: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .js [data-reveal] {
+    opacity: 1;
+    transform: none;
+  }
+}

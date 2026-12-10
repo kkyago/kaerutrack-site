@@ -108,4 +108,46 @@
       })
     );
   }
+
+  // Scroll reveal: entra de baixo ao descer, de cima ao subir
+  const revealables = document.querySelectorAll(
+    "main section:not(#top) > .wrap > *, main .cards > .card, .site-foot .wrap > *"
+  );
+  if (revealables.length && "IntersectionObserver" in window) {
+    let dir = "down";
+    let lastY = window.scrollY;
+    window.addEventListener(
+      "scroll",
+      () => {
+        dir = window.scrollY > lastY ? "down" : "up";
+        lastY = window.scrollY;
+      },
+      { passive: true }
+    );
+
+    revealables.forEach((el) => {
+      el.dataset.reveal = "";
+    });
+
+    const io = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            entry.target.classList.toggle("from-up", dir === "up");
+            entry.target.classList.add("in");
+          } else {
+            entry.target.classList.remove("in", "from-up");
+          }
+        });
+      },
+      { threshold: 0.05, rootMargin: "0px 0px -10% 0px" }
+    );
+    revealables.forEach((el) => io.observe(el));
+
+    // teclado: nunca deixar o foco cair em algo invisível
+    document.addEventListener("focusin", (event) => {
+      const el = event.target.closest("[data-reveal]");
+      if (el) el.classList.add("in");
+    });
+  }
 })();
