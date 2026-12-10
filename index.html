@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>KaeruTrack — Rastreador de encomendas para Android</title>
+  <meta name="description" content="Correios, Shopee Xpress, Loggi, Cainiao, J&T e mais quatro transportadoras em um só app. Grátis, sem conta, sem anúncio e de código aberto.">
+  <meta name="author" content="kkyago">
+  <meta name="color-scheme" content="dark">
+  <meta name="theme-color" content="#060607">
+  <link rel="icon" href="assets/brand/icon.png" type="image/png">
+  <link rel="apple-touch-icon" href="assets/brand/icon.png">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="KaeruTrack — Sua encomenda volta pra casa.">
+  <meta property="og:description" content="Um rastreador de encomendas para Android. Nove transportadoras, sem conta, sem anúncio, GPL-3.0.">
+  <meta property="og:image" content="assets/screens/screen-3.jpg">
+  <meta property="og:image:alt" content="Tela de rastreio do KaeruTrack com a linha do tempo de um pacote dos Correios.">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script>document.documentElement.classList.add('js');</script>
+</head>
+<body>
+  <a class="skip" href="#main">Pular para o conteúdo</a>
+
+  <header class="site-head">
+    <div class="wrap head-inner">
+      <a class="brand" href="#top" aria-label="KaeruTrack, início">
+        <img src="assets/brand/icon.png" alt="" width="30" height="30">
+        <span>KaeruTrack</span>
+      </a>
+
+      <nav class="nav" aria-label="Principal">
+        <a href="#recursos">Recursos</a>
+        <a href="#telas">Telas</a>
+        <a href="#transportadoras">Transportadoras</a>
+        <a href="#codigo">Código aberto</a>
+      </nav>
+
+      <a class="btn btn-primary btn-sm" href="https://github.com/kkyago/KaeruTrack/releases/latest/download/KaeruTrack.apk">
+        Baixar APK
+        <svg viewBox="0 0 24 24" width="15" height="15" aria-hidden="true"><path d="M12 4v12m0 0 5-5m-5 5-5-5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </a>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- HERO -->
+    <section class="hero" id="top">
+      <div class="wrap">
+        <p class="eyebrow"><span class="dot" aria-hidden="true"></span> Rastreador de encomendas · Android</p>
+
+        <h1 class="hero-title">
+          <span class="line"><span>Encomendas</span></span>
+          <span class="line outline"><span>centralizadas.</span></span>
+        </h1>
+
+        <div class="hero-row">
+          <div class="hero-copy">
+            <p class="lede">Várias transportadoras num lugar só: Correios, Shopee Xpress, Loggi, Cainiao, J&amp;T e mais quatro. Grátis, sem conta e sem anúncio.</p>
+
+            <div class="actions">
+              <a class="btn btn-primary" href="https://github.com/kkyago/KaeruTrack/releases/latest/download/KaeruTrack.apk">
+                Baixar o APK
+                <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path d="M12 4v12m0 0 5-5m-5 5-5-5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </a>
+              <a class="btn btn-ghost" href="https://github.com/kkyago/KaeruTrack" target="_blank" rel="noopener">
+                Código no GitHub
+                <svg viewBox="0 0 24 24" width="15" height="15" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </a>
+            </div>
+
+            <ul class="meta" aria-label="Detalhes técnicos">
+              <li>v8.0.0</li>
+              <li>Android 10+</li>
+              <li>GPL-3.0</li>
+              <li>PT · EN · ES</li>
+            </ul>
+          </div>
+
+          <pre class="frog" id="frog" aria-hidden="true"></pre>
+        </div>
+      </div>
+
+      <div class="wrap">
+        <div class="waybill" aria-label="Exemplo de código de rastreio">
+          <span class="waybill-side">Waybill · exemplo</span>
+          <button class="copy" type="button" data-copy="AD123456789BR" aria-label="Copiar o código de exemplo AD123456789BR">
+            <span class="barcode" aria-hidden="true"></span>
+            <span class="code" data-code aria-live="polite">AD 123 456 789 BR</span>
+          </button>
+          <span class="waybill-side right">Destino · sua casa</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- STATS -->
+    <section class="stats" aria-label="Números do KaeruTrack">
+      <div class="wrap stats-grid">
+        <div class="stat"><strong>09</strong><span>Transportadoras</span></div>
+        <div class="stat"><strong>03</strong><span>Idiomas</span></div>
+        <div class="stat"><strong>00</strong><span>Contas e anúncios</span></div>
+        <div class="stat"><strong>GPL-3.0</strong><span>Licença</span></div>
+      </div>
+    </section>
+
+    <!-- RECURSOS -->
+    <section class="section" id="recursos">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="label"><span>01</span> Recursos</p>
+          <h2>Tudo o que importa.<br><span class="dim">Nada que não.</span></h2>
+          <p class="section-note">O Kaeru nasceu para resolver uma coisa só: saber onde está a encomenda, sem abrir cinco sites diferentes.</p>
+        </div>
+
+        <div class="cards">
+          <article class="card">
+            <div class="card-top">
+              <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8.5 12 4l8 4.5v7L12 20l-8-4.5v-7Z M4 8.5 12 13l8-4.5M12 13v7" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linejoin="round"/></svg>
+              <span class="num">01</span>
+            </div>
+            <div class="card-body">
+              <h3>Rastreio unificado</h3>
+              <p>Cole o código e o Kaeru descobre a transportadora sozinho. Um campo, nove serviços, o mesmo histórico.</p>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card-top">
+              <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7h18M3 12h18M3 17h11" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"/></svg>
+              <span class="num">02</span>
+            </div>
+            <div class="card-body">
+              <h3>Nove transportadoras</h3>
+              <p>Correios, Loggi, Shopee Xpress, Cainiao, Anjun, Melhor Envio, Total Express, J&amp;T e Magalog.</p>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card-top">
+              <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9a6 6 0 1 1 11.3 3M6 9V5m0 4h4" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/><path d="M18 15a6 6 0 0 1-11.3-3M18 15v4m0-4h-4" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/><circle cx="12" cy="12" r="1.6" fill="currentColor"/></svg>
+              <span class="num">03</span>
+            </div>
+            <div class="card-body">
+              <h3>Notificações de verdade</h3>
+              <p>Saiu da agência, chegou na sua cidade, foi entregue. O app avisa sem você precisar abrir.</p>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card-top">
+              <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 1 0 0 18c1.4 0 2-.9 2-1.9 0-1.4-1.6-1.8-1.6-3.1 0-1 .8-1.8 1.9-1.8H16a5 5 0 0 0 5-5C21 5.6 17 3 12 3Z" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linejoin="round"/><circle cx="7.6" cy="11" r="1.1" fill="currentColor"/><circle cx="10.4" cy="7.4" r="1.1" fill="currentColor"/><circle cx="15" cy="7.6" r="1.1" fill="currentColor"/></svg>
+              <span class="num">04</span>
+            </div>
+            <div class="card-body">
+              <h3>Material You</h3>
+              <p>A cor do app acompanha o seu papel de parede. Do jeito que o Android faz melhor.</p>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card-top">
+              <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 18h10a4 4 0 0 0 .6-7.96A6 6 0 0 0 6.1 9.4 4.3 4.3 0 0 0 7 18Z" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linejoin="round"/><path d="M12 10v5m0 0-2-2m2 2 2-2" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              <span class="num">05</span>
+            </div>
+            <div class="card-body">
+              <h3>Backup local e na nuvem</h3>
+              <p>Salve o histórico no aparelho ou na nuvem. Troque de celular sem perder nenhum pacote.</p>
+            </div>
+          </article>
+
+          <article class="card card-invert">
+            <div class="card-top">
+              <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="m8 8-4 4 4 4M16 8l4 4-4 4M13.5 5l-3 14" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              <span class="num">06</span>
+            </div>
+            <div class="card-body">
+              <h3>Sem letras miúdas</h3>
+              <p>GPL-3.0, sem anúncio e sem telemetria. O código é público e o histórico é seu.</p>
+              <a class="card-link" href="https://github.com/kkyago/KaeruTrack" target="_blank" rel="noopener">kkyago/KaeruTrack <span aria-hidden="true">↗</span></a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- TELAS -->
+    <section class="section screens" id="telas">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="label"><span>02</span> Telas</p>
+          <h2>Por dentro<br><span class="dim">do app.</span></h2>
+          <p class="section-note">Interface real, sem mockup. É isso que você vê depois de instalar.</p>
+        </div>
+
+        <div class="screen-grid">
+          <figure class="screen">
+            <figcaption><span class="num">01</span> Busca <em>Um código. O app reconhece a transportadora.</em></figcaption>
+            <div class="device"><img src="assets/screens/screen-1.jpg" width="1080" height="2340" loading="lazy" alt="Tela de busca do KaeruTrack com o campo de código e os logos das transportadoras."></div>
+          </figure>
+
+          <figure class="screen">
+            <figcaption><span class="num">02</span> Rastreio <em>Cada movimento, com data, hora e unidade.</em></figcaption>
+            <div class="device"><img src="assets/screens/screen-3.jpg" width="1080" height="2340" loading="lazy" alt="Tela de rastreio com a linha do tempo completa de um pacote dos Correios."></div>
+          </figure>
+
+          <figure class="screen">
+            <figcaption><span class="num">03</span> Estatísticas <em>Quantos pacotes, quanto tempo, qual mês.</em></figcaption>
+            <div class="device"><img src="assets/screens/screen-4.jpg" width="1080" height="2340" loading="lazy" alt="Tela de estatísticas do KaeruTrack com 30 pacotes registrados e gráficos de atividade."></div>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- TRANSPORTADORAS -->
+    <section class="section" id="transportadoras">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="label"><span>03</span> Transportadoras</p>
+          <h2>Nove serviços.<br><span class="dim">Uma caixa de entrada.</span></h2>
+          <p class="section-note">Todas no mesmo padrão de status, para você comparar sem traduzir jargão.</p>
+        </div>
+
+        <ul class="carriers">
+          <li><span class="num">01</span><span class="name">Correios</span></li>
+          <li><span class="num">02</span><span class="name">Loggi</span></li>
+          <li><span class="num">03</span><span class="name">Shopee Xpress</span></li>
+          <li><span class="num">04</span><span class="name">Cainiao</span></li>
+          <li><span class="num">05</span><span class="name">Anjun Express</span></li>
+          <li><span class="num">06</span><span class="name">Melhor Envio</span></li>
+          <li><span class="num">07</span><span class="name">Total Express</span></li>
+          <li><span class="num">08</span><span class="name">J&amp;T Express</span></li>
+          <li><span class="num">09</span><span class="name">Magalog</span></li>
+        </ul>
+
+        <p class="fineprint">O KaeruTrack não é afiliado às transportadoras. As marcas pertencem aos seus donos e aparecem aqui apenas para identificar o serviço. Os dados vêm de fontes públicas de terceiros e podem ficar indisponíveis sem aviso.</p>
+      </div>
+    </section>
+
+    <!-- CÓDIGO ABERTO -->
+    <section class="section open" id="codigo">
+      <div class="wrap open-grid">
+        <div>
+          <p class="label"><span>04</span> Código aberto</p>
+          <h2>Seu pacote.<br>Seus dados.<br><span class="dim">Seu código.</span></h2>
+        </div>
+
+        <div class="open-body">
+          <p class="open-lede">Sem login, sem anúncio, sem telemetria. O histórico fica no seu aparelho — ou no seu backup. E o código está no GitHub para quem quiser ler, auditar ou melhorar.</p>
+
+          <ul class="facts">
+            <li><span>Licença</span><span>GPL-3.0</span></li>
+            <li><span>Conta</span><span>Nenhuma</span></li>
+            <li><span>Anúncios</span><span>Nenhum</span></li>
+            <li><span>Backup</span><span>Local ou nuvem</span></li>
+          </ul>
+
+          <a class="repo" href="https://github.com/kkyago/KaeruTrack" target="_blank" rel="noopener">
+            <span class="repo-main">
+              <strong>kkyago/KaeruTrack</strong>
+              <span>Android · Kotlin · Jetpack Compose</span>
+            </span>
+            <span class="repo-arrow" aria-hidden="true">↗</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- DOWNLOAD -->
+    <section class="download" id="download">
+      <div class="wrap">
+        <p class="label center"><span>05</span> Download</p>
+        <h2 class="download-title">
+          <span>Pronto pra</span>
+          <span class="outline">volta pra casa.</span>
+        </h2>
+        <p class="download-note">Baixe direto do GitHub. Sem loja, sem intermediário, sem cadastro.</p>
+
+        <div class="download-actions">
+          <a class="btn btn-primary btn-lg" href="https://github.com/kkyago/KaeruTrack/releases/latest/download/KaeruTrack.apk">
+            <img src="assets/brand/icon.png" alt="" width="22" height="22">
+            Baixar o APK
+            <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path d="M12 4v12m0 0 5-5m-5 5-5-5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+          <a class="btn btn-ghost btn-lg" href="https://github.com/kkyago/KaeruTrack/releases" target="_blank" rel="noopener">Notas da versão ↗</a>
+        </div>
+
+        <p class="download-meta">v8.0.0 · Android 10 ou superior · GPL-3.0 · Grátis</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-foot">
+    <div class="wrap foot-grid">
+      <div class="foot-brand">
+        <a class="brand" href="#top">
+          <img src="assets/brand/icon.png" alt="" width="26" height="26">
+          <span>KaeruTrack</span>
+        </a>
+        <p>Um rastreador de encomendas para Android. Feito por <a href="https://github.com/kkyago" target="_blank" rel="noopener">Yago</a>, aberto para quem quiser usar.</p>
+      </div>
+
+      <nav class="foot-col" aria-label="Produto">
+        <h2>Produto</h2>
+        <a href="#recursos">Recursos</a>
+        <a href="#telas">Telas</a>
+        <a href="#transportadoras">Transportadoras</a>
+        <a href="#download">Download</a>
+      </nav>
+
+      <nav class="foot-col" aria-label="Projeto">
+        <h2>Projeto</h2>
+        <a href="https://github.com/kkyago/KaeruTrack" target="_blank" rel="noopener">GitHub ↗</a>
+        <a href="https://github.com/kkyago/KaeruTrack/blob/main/LICENSE" target="_blank" rel="noopener">Licença GPL-3.0 ↗</a>
+        <a href="https://github.com/sponsors/kkyago" target="_blank" rel="noopener">GitHub Sponsors ↗</a>
+        <a href="https://ko-fi.com/kkyago" target="_blank" rel="noopener">Ko-fi ↗</a>
+      </nav>
+
+      <div class="foot-col">
+        <h2>Legal</h2>
+        <p>Não afiliado aos Correios nem a outras transportadoras. Dados de fontes públicas de terceiros.</p>
+        <a href="https://github.com/kkyago/KaeruTrack#readme" target="_blank" rel="noopener">Aviso completo ↗</a>
+      </div>
+    </div>
+
+    <div class="wrap foot-bottom">
+      <span>© <span data-year>2026</span> KaeruTrack</span>
+      <span>Feito no Brasil · <span class="mono">GPL-3.0</span></span>
+    </div>
+  </footer>
+
+  <script src="assets/frog/frog.js" defer></script>
+  <script src="assets/js/main.js" defer></script>
+</body>
+</html>
