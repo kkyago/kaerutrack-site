@@ -277,6 +277,7 @@ button {
   color: var(--canvas);
   -webkit-text-stroke: 1.5px rgba(243, 241, 234, 0.95);
   paint-order: stroke fill;
+  letter-spacing: 0.022em;
 }
 
 @supports not (-webkit-text-stroke: 1px black) {
@@ -286,17 +287,25 @@ button {
 }
 
 .hero-row {
+  --frog-w: clamp(320px, 36vw, 480px);
   display: grid;
-  grid-template-columns: minmax(0, 1fr) clamp(320px, 36vw, 480px);
+  grid-template-columns: minmax(0, 1fr) var(--frog-w);
   gap: 48px;
   align-items: start;
+  /* reserva a altura do sapo (56 linhas) mesmo com ele fora do fluxo */
+  min-height: calc(var(--frog-w) * 0.8333);
   margin-top: 44px;
 }
 
 .frog {
+  /* absoluto só na vertical: left reproduz a coluna do grid, então nada anda na horizontal */
+  position: absolute;
+  top: calc(50vh - 75px);
+  left: calc(50% + min(640px, 50% - var(--gutter)) - var(--frog-w));
+  width: var(--frog-w);
   margin: 0;
   font-family: var(--mono);
-  font-size: calc(clamp(320px, 36vw, 480px) / 67.2);
+  font-size: calc(var(--frog-w) / 67.2);
   line-height: 1;
   color: var(--ink);
   white-space: pre;
@@ -304,28 +313,18 @@ button {
   pointer-events: none;
   opacity: 0.92;
   overflow: hidden;
+  transform: translateY(-50%);
 }
 
 .js .frog {
   opacity: 0;
-  transform: translateY(16px);
+  transform: translateY(calc(-50% + 16px));
   transition: opacity 0.9s ease 0.3s, transform 1s var(--ease) 0.3s;
 }
 
 body.is-ready .frog {
   opacity: 0.92;
-  transform: none;
-}
-
-@media (max-width: 900px) {
-  .hero-row {
-    grid-template-columns: 1fr;
-  }
-
-  .frog {
-    font-size: min(calc((100vw - 48px) / 67.2), 6px);
-    margin-top: 8px;
-  }
+  transform: translateY(-50%);
 }
 
 .lede {
@@ -1091,7 +1090,8 @@ body.is-ready .hero-media {
   }
 
   .hero-row {
-    grid-template-columns: 1fr 340px;
+    --frog-w: 340px;
+    grid-template-columns: 1fr var(--frog-w);
     gap: 40px;
   }
 
@@ -1136,6 +1136,26 @@ body.is-ready .hero-media {
     grid-template-columns: 1fr;
     gap: 40px;
     margin-top: 36px;
+    min-height: 0;
+  }
+
+  .frog {
+    position: static;
+    top: auto;
+    left: auto;
+    width: auto;
+    max-width: 100%;
+    margin: 8px 0 0;
+    font-size: min(calc((100vw - 48px) / 67.2), 6px);
+    transform: none;
+  }
+
+  .js .frog {
+    transform: translateY(16px);
+  }
+
+  body.is-ready .frog {
+    transform: none;
   }
 
   .hero-media {
