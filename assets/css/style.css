@@ -702,7 +702,7 @@ h2 {
   background: var(--surface);
   border-top: 1px solid var(--line);
   padding-top: 88px;
-  padding-bottom: 140px;
+  padding-bottom: 0;
 }
 
 .screen-grid {
@@ -759,15 +759,41 @@ h2 {
 
 .stage {
   display: grid;
-  grid-template-columns: auto minmax(0, 560px);
+  grid-template-columns: auto minmax(0, 520px);
   justify-content: center;
-  gap: clamp(40px, 7vw, 104px);
-  align-items: center;
+  gap: clamp(40px, 6vw, 88px);
+  align-items: start;
   margin-top: 56px;
 }
 
+/* moldura de iPhone (PNG) com a captura no vão da tela, cortada pela base */
 .stage .device {
-  width: clamp(190px, 15vw, 215px);
+  --w: clamp(240px, 29vw, 430px);
+  position: relative;
+  width: var(--w);
+  height: min(calc(var(--w) * 1.35), 60vh);
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  border: 0;
+  border-radius: 0;
+  background: none;
+  -webkit-mask-image: linear-gradient(to bottom, #000 55%, rgba(0, 0, 0, 0.5) 84%, transparent 99%);
+  mask-image: linear-gradient(to bottom, #000 55%, rgba(0, 0, 0, 0.5) 84%, transparent 99%);
+}
+
+.stage .device .frame { position: relative; z-index: 1; display: block; width: 100%; height: auto; }
+
+.stage .device .shot {
+  position: absolute;
+  z-index: 0;
+  top: calc(var(--w) * 0.0509);
+  left: calc(var(--w) * 0.142);
+  width: calc(var(--w) * 0.706);
+  height: calc(var(--w) * 1.528);
+  object-fit: cover;
+  object-position: top;
+  border-radius: 6.4% / 3%;
 }
 
 .stack {
@@ -827,7 +853,7 @@ h2 {
   }
 
   .stage .device {
-    width: min(250px, 68vw);
+    --w: min(250px, 68vw);
   }
 
   .stack {

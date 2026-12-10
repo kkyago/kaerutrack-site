@@ -96,7 +96,7 @@
   // Telas: o aparelho mostra a captura do passo aberto
   const stack = document.querySelector(".stack");
   if (stack) {
-    const phone = stack.closest(".stage").querySelector(".stage-phone img");
+    const phone = stack.closest(".stage").querySelector(".stage-phone .shot");
     const items = [...stack.querySelectorAll("details")];
     items.forEach((item) =>
       item.addEventListener("toggle", () => {
