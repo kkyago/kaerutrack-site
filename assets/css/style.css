@@ -1476,6 +1476,26 @@ body.is-ready .hero-media {
   }
 }
 
+/* ---------- interface guidelines: polish ---------- */
+
+.hero-title,
+.section-head h2,
+.download-title {
+  text-wrap: balance;
+}
+
+.stat strong,
+.code {
+  font-variant-numeric: tabular-nums;
+}
+
+a,
+button,
+summary {
+  touch-action: manipulation;
+  -webkit-tap-highlight-color: transparent;
+}
+
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;
