@@ -192,21 +192,39 @@
           <p class="section-note">Interface real, sem mockup. É isso que você vê depois de instalar.</p>
         </div>
 
-        <div class="screen-grid">
-          <figure class="screen">
-            <figcaption><span class="num">01</span> Busca <em>Um código. O app reconhece a transportadora.</em></figcaption>
-            <div class="device"><img src="assets/screens/screen-1.jpg" width="1080" height="2340" loading="lazy" alt="Tela de busca do KaeruTrack com o campo de código e os logos das transportadoras."></div>
-          </figure>
+        <div class="stage">
+          <div class="device stage-phone">
+            <img src="assets/screens/screen-1.jpg" width="1080" height="2340" alt="Tela de busca do KaeruTrack com o campo de código e os logos das transportadoras.">
+          </div>
 
-          <figure class="screen">
-            <figcaption><span class="num">02</span> Rastreio <em>Cada movimento, com data, hora e unidade.</em></figcaption>
-            <div class="device"><img src="assets/screens/screen-3.jpg" width="1080" height="2340" loading="lazy" alt="Tela de rastreio com a linha do tempo completa de um pacote dos Correios."></div>
-          </figure>
+          <div class="stack">
+            <details class="card" data-screen="assets/screens/screen-1.jpg" open>
+              <summary>
+                <svg class="ico" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><circle cx="11" cy="11" r="6.5" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="m16 16 4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+                <h3>Cole o código</h3>
+                <span class="num">01</span>
+              </summary>
+              <p>O app lê o formato do código e reconhece a transportadora sozinho. Sem escolher na lista, sem criar conta.</p>
+            </details>
 
-          <figure class="screen">
-            <figcaption><span class="num">03</span> Estatísticas <em>Quantos pacotes, quanto tempo, qual mês.</em></figcaption>
-            <div class="device"><img src="assets/screens/screen-4.jpg" width="1080" height="2340" loading="lazy" alt="Tela de estatísticas do KaeruTrack com 30 pacotes registrados e gráficos de atividade."></div>
-          </figure>
+            <details class="card" data-screen="assets/screens/screen-3.jpg">
+              <summary>
+                <svg class="ico" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M12 7.5V12l3 2" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+                <h3>Acompanhe</h3>
+                <span class="num">02</span>
+              </summary>
+              <p>Cada movimento com data, hora e unidade. O histórico do pacote fica salvo no aparelho e atualiza quando você abre.</p>
+            </details>
+
+            <details class="card" data-screen="assets/screens/screen-4.jpg">
+              <summary>
+                <svg class="ico" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M4 20h16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/><path d="M7 20v-6m5 6V8m5 12v-9" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+                <h3>Compare</h3>
+                <span class="num">03</span>
+              </summary>
+              <p>Quantos pacotes, quanto tempo em trânsito, qual mês rendeu mais. Tudo calculado localmente, sem enviar nada para fora.</p>
+            </details>
+          </div>
         </div>
       </div>
     </section>

@@ -92,4 +92,20 @@
       })
       .catch(() => {});
   }
+
+  // Telas: o aparelho mostra a captura do passo aberto
+  const stack = document.querySelector(".stack");
+  if (stack) {
+    const phone = stack.closest(".stage").querySelector(".stage-phone img");
+    const items = [...stack.querySelectorAll("details")];
+    items.forEach((item) =>
+      item.addEventListener("toggle", () => {
+        if (!item.open) return;
+        items.forEach((other) => {
+          if (other !== item) other.open = false;
+        });
+        phone.src = item.dataset.screen;
+      })
+    );
+  }
 })();
