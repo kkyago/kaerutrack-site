@@ -77,4 +77,19 @@
       document.addEventListener("visibilitychange", () => (document.hidden ? stop() : start()));
     }
   }
+
+  // Downloads reais do GitHub; o HTML traz um número de reserva
+  const downloads = document.querySelector("[data-downloads]");
+  if (downloads) {
+    fetch("https://api.github.com/repos/kkyago/KaeruTrack/releases")
+      .then((r) => (r.ok ? r.json() : Promise.reject(new Error("api"))))
+      .then((releases) => {
+        const total = releases.reduce(
+          (sum, rel) => sum + (rel.assets || []).reduce((n, asset) => n + (asset.download_count || 0), 0),
+          0
+        );
+        if (total) downloads.textContent = total.toLocaleString("pt-BR");
+      })
+      .catch(() => {});
+  }
 })();

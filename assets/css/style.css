@@ -274,7 +274,7 @@ button {
 }
 
 .hero-title .outline > span {
-  color: var(--canvas);
+  color: transparent;
   -webkit-text-stroke: 1.5px rgba(243, 241, 234, 0.95);
   paint-order: stroke fill;
   letter-spacing: 0.022em;
@@ -292,8 +292,6 @@ button {
   grid-template-columns: minmax(0, 1fr) var(--frog-w);
   gap: 48px;
   align-items: start;
-  /* reserva a altura do sapo (56 linhas) mesmo com ele fora do fluxo */
-  min-height: calc(var(--frog-w) * 0.8333);
   margin-top: 44px;
 }
 
@@ -501,8 +499,8 @@ body.is-ready .frog {
 
 .stats-grid {
   display: grid;
-  grid-template-columns: repeat(4, 1fr);
-  padding: 64px 0;
+  grid-template-columns: repeat(5, 1fr);
+  padding: 44px 0;
 }
 
 .stat {
@@ -1084,6 +1082,25 @@ body.is-ready .hero-media {
   }
 }
 
+/* telas baixas: aperta o herói para o waybill e os números caberem na primeira tela */
+@media (max-height: 940px) {
+  .hero {
+    padding-top: 40px;
+  }
+
+  .hero-title {
+    margin-top: 20px;
+  }
+
+  .hero-row {
+    margin-top: 28px;
+  }
+
+  .stats-grid {
+    padding: 24px 0;
+  }
+}
+
 @media (max-width: 1080px) {
   :root {
     --gutter: 24px;
@@ -1180,7 +1197,7 @@ body.is-ready .hero-media {
     padding: 48px 0;
   }
 
-  .stat:nth-child(3) {
+  .stat:nth-child(odd) {
     border-left: 0;
     padding-left: 0;
   }
